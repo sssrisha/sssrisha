@@ -5,9 +5,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:17152B,50:30265B,100:6548B5&height=200&section=header&text=SRISHA&fontSize=60&fontColor=EDE9FF&fontAlignY=38&animation=fadeIn&desc=AI%20%26%20Data%20Science%20Undergraduate&descAlignY=60&descSize=18" width="100%" />
 
-<h3 align="center">
-  Exploring Artificial Intelligence • Building Practical Solutions • Learning Every Day
-</h3>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=B9A5FF&center=true&vCenter=true&width=650&lines=Exploring+Artificial+Intelligence;Building+Practical+Solutions;Learning+Data+Science+%26+Development;Turning+Ideas+Into+Projects" />
 
 </div>
 
