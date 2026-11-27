@@ -5,7 +5,9 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:17152B,50:30265B,100:6548B5&height=200&section=header&text=SRISHA&fontSize=60&fontColor=EDE9FF&fontAlignY=38&animation=fadeIn&desc=AI%20%26%20Data%20Science%20Undergraduate&descAlignY=60&descSize=18" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=B9A5FF&center=true&vCenter=true&width=650&lines=Exploring+Artificial+Intelligence;Building+Practical+Solutions;Learning+Data+Science+%26+Development;Turning+Ideas+Into+Projects" />
+<h3 align="center">
+  Exploring Artificial Intelligence • Building Practical Solutions • Learning Every Day
+</h3>
 
 </div>
 
@@ -78,27 +80,57 @@ Hey! I'm **Srisha**, an Artificial Intelligence and Data Science undergraduate w
 
 <!-- ================ FEATURED PROJECTS ================ -->
 
-## 🚀 Featured Projects
 
-<div align="center">
+<h2 align="left">🚀 Featured Projects</h2>
 
-<a href="https://github.com/sssrisha/AI-Startup-idea-generator-and-viability">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=sssrisha&repo=AI-Startup-idea-generator-and-viability&theme=tokyonight&hide_border=true" />
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<h3 align="center">💡 AI Startup Idea Generator</h3>
+
+<p align="center">
+<a href="https://github.com/sssrisha/AI---Startup-idea-generator-and-viability">
+<img src="https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
+</p>
 
-<a href="https://github.com/sssrisha/TenderGuard">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=sssrisha&repo=TenderGuard&theme=tokyonight&hide_border=true" />
+<p>
+An AI-powered platform for generating startup ideas and evaluating their business viability.
+</p>
+
+<p align="center">
+<img src="https://img.shields.io/badge/AI%2FML-purple?style=flat-square"/>
+<img src="https://img.shields.io/badge/Python-blue?style=flat-square&logo=python"/>
+<img src="https://img.shields.io/badge/Node.js-green?style=flat-square&logo=node.js"/>
+</p>
+
+</td>
+
+<td width="50%" valign="top">
+
+<h3 align="center">🛡️ Shadow Fleet Detection</h3>
+
+<p align="center">
+<a href="https://github.com/yohithareddyad24-sys/shadow-fleet-detection-sna">
+<img src="https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
+</p>
 
-<a href="https://github.com/sssrisha/AI-Powered-House-Planner">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=sssrisha&repo=AI-Powered-House-Planner&theme=tokyonight&hide_border=true" />
-</a>
+<p>
+A Social Network Analysis project focused on identifying suspicious maritime vessel networks and detecting potential shadow fleet activities.
+</p>
 
-<a href="https://github.com/sssrisha/FitScan">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=sssrisha&repo=FitScan&theme=tokyonight&hide_border=true" />
-</a>
+<p align="center">
+<img src="https://img.shields.io/badge/Social_Network_Analysis-purple?style=flat-square"/>
+<img src="https://img.shields.io/badge/Python-blue?style=flat-square&logo=python"/>
+<img src="https://img.shields.io/badge/Data_Analytics-orange?style=flat-square"/>
+</p>
 
-</div>
+</td>
+</tr>
+</table>
+
 
 ---
 
