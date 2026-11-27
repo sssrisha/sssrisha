@@ -58,7 +58,18 @@ Hey! I'm **Srisha**, an Artificial Intelligence and Data Science undergraduate w
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api?username=sssrisha&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sssrisha&layout=compact&theme=tokyonight&hide_border=true" />
+<div align="center">
+
+### 💻 Languages I Work With
+
+<img src="https://img.shields.io/badge/Python-Primary-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/SQL-Primary-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+
+<br/><br/>
+
+<img src="https://skillicons.dev/icons?i=java,c,cpp,js,r&theme=dark"/>
+
+</div>
 
 </div>
 
